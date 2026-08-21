@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local datasets
+dataset/*.csv
+train_test_network*.csv
+
+# Generated model files
+models/*.joblib
+models/*.npz
+
+# Backup scripts
+src/*_baseline.py
+
+# Python virtual environment files
+*.egg-info/

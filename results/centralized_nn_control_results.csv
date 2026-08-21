@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,Features,Epochs
+Centralized_Neural_Network,0.9495734348339677,0.9869177890011224,0.9478559638899181,0.9669925600096222,57,12
